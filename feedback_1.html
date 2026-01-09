@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback | Akash special Mutton Biryani</title>
+<style>
+:root {
+--primary-color: #d35400;
+--secondary-color: #f39c12;
+--dark-color: #2c3e50;
+--light-color: #fffaf0;
+}
+body {
+font-family: 'Segoe UI', sans-serif;
+margin: 0;
+background-color: var(--light-color);
+color: var(--dark-color);
+}
+header {
+background-color: var(--primary-color);
+color: white;
+padding: 1rem;
+text-align: center;
+}
+nav ul {
+list-style: none;
+padding: 0;
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+nav a { color: white; text-decoration: none; font-weight: bold; }
+.container {
+max-width: 600px;
+margin: 3rem auto;
+padding: 2rem;
+background: white;
+border-radius: 15px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+h2 { color: var(--primary-color); text-align: center; }
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+input, textarea, select {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+box-sizing: border-box;
+}
+.submit-btn{
+background-color: var(--secondary-color);
+color: white;
+border: none;
+padding: 12px 20px;
+width: 100%;
+border-radius: 25px;
+font-size: 1.1rem;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+.rating-wrapper {
+display: flex;
+justify-content: space-between;
+gap: 10px;
+margin-top: 10px;
+}
+.rating-option {
+flex: 1;
+text-align: center;
+}
+.rating-option input[type="radio"] {
+display: none;
+}
+.rating-option label {
+display: block;
+padding: 10px;
+border: 2px solid var(--secondary-color);
+border-radius: 8px;
+cursor: pointer;
+transition: all 0.3s ease;
+font-weight: bold;
+}
+.rating-option input[type="radio"]:checked + label {
+background-color: var(--secondary-color);
+color: white;
+border-color: var(--primary-color);
+transform: scale(1.05);
+}
+.submit-btn:hover { background-color: var(--primary-color); }
+footer { text-align: center; padding: 2rem; background: var(--dark-color); color: w
+hite; margin-top: 3rem; }
+</style>
+</head>
+<body>
+<header>
+<nav>
+<ul>
+<li><a href="home_page.html">Home</a></li>
+<li><a href="page_1.html">Recipes</a></li>
+</ul>
+</nav>
+<h1>Akash Biryani Recipe's</h1>
+</header>
+<div class="container">
+<h2>We Value Your Flavor!</h2>
+<p style="text-align: center;">How was your biryani experience? Let us know!</p
+>
+<form>
+<div class="form-group">
+<label>Name</label>
+<input type="text" placeholder="Enter your name" required>
+</div>
+<div class="form-group">
+<label>Which recipe did you try?</label>
+<select>
+<option>Mutton Biryani</option>
+<option>Veg Biryani</option>
+<option>Egg Biryani</option>
+</select>
+</div>
+<div class="form-group">
+<label>Your Rating (1-5)</label>
+<div class="rating-wrapper">
+<div class="rating-option">
+<input type="radio" id="r1" name="rating" value="1" required>
+<label for="r1">1</label>
+</div>
+<div class="rating-option">
+<input type="radio" id="r2" name="rating" value="2">
+<label for="r2">2</label>
+</div>
+<div class="rating-option">
+<input type="radio" id="r3" name="rating" value="3">
+<label for="r3">3</label>
+</div>
+<div class="rating-option">
+<input type="radio" id="r4" name="rating" value="4">
+<label for="r4">4</label>
+</div>
+<div class="rating-option">
+<input type="radio" id="r5" name="rating" value="5">
+<label for="r5">5</label>
+</div>
+</div>
+</div>
+<div class="form-group">
+<label>Message</label>
+<textarea rows="5" placeholder="Share your thoughts..."></textarea>
+</div>
+<button type="submit" class="submit-btn">Send Feedback</button>
+</form>
+</div>
+<footer>
+<address>Akash Gadekar<br>Zeal colleage</address>
+</footer>
+</body>
+</html>
